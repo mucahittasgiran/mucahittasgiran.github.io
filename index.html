@@ -1,345 +1,582 @@
 <!DOCTYPE html>
-<html lang="en">
-	
+<html lang="en" data-lang="en">
 <head>
-<meta charset="utf-8" />
-<title>Mücahit TAŞGIRAN</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta content="Biyomedikal Mühendisi" name="description" />
-<meta content="Mücahit TAŞGIRAN" name="author" />
-
-<!-- App favicon -->
-<link rel="shortcut icon" href="images/favicon.png">
-
-<link href="plugins/filter/magnific-popup.css" rel="stylesheet" type="text/css" />
-<link href="plugins/animated/headline.css" rel="stylesheet" type="text/css" />
-
-<!-- App css -->
-<link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
-<link href="css/icons.css" rel="stylesheet" type="text/css" />
-<link href="css/style.css" rel="stylesheet" type="text/css" />
-
-<script>
-if (window.location.protocol !== "https:"){window.location.protocol = "https";}
-</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mücahit Taşgıran — Biomedical Engineer | EU MDR Lead Auditor &amp; Product Reviewer</title>
+  <meta name="description" content="Biomedical Engineer with 3 years of full-time Notified Body experience (NB 2292) as an EU MDR (2017/745) and ISO 13485:2016 Lead Auditor, Product Reviewer, and Electrical Test Expert." />
+  <meta name="author" content="Mücahit Taşgıran" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="shortcut icon" href="images/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("mt_lang"); } catch (e) {}
+      var lang = (q === "tr" || q === "en") ? q : (saved === "tr" ? "tr" : "en");
+      document.documentElement.setAttribute("data-lang", lang);
+      document.documentElement.setAttribute("lang", lang);
+    })();
+  </script>
 </head>
-
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-navbar">
-<div class="container">
-<a class="navbar-brand" href="#">MÜCAHİT TAŞGIRAN</a>
-<div id="nav">
-<ul class="navbar-nav ml-auto">
-<li class="nav-item">
-<a class=" btn-blue btn-sm px-4" href="./mucahit_tasgiran_ozgecmis.pdf"><i class="'uil uil-file-download mr-1 font-16"></i>CV'mi İndir</a>
-<a class="btn-danger btn-sm px-4" href="./tr"><i class="'uil uil-globe mr-1 font-16"></i>TR</a>
-</li>
-</ul>
-</div><!--end collapse-->
-</div><!--end container-->
-</nav><!--end nav-->
 
-<div class="main-wraper">
-<div class="container">
-<div class="row">
-<div class="col-12 col-print-12 px-0">
-<div class="position-fixed profile-box-left py-5 px-4" id="profile_ripple">
-<div class="zoo-profile-main-pic">
-<img src="images/users/user-4.jpg" alt="" height="100" class="rounded-circle d-block mx-auto">
-</div>
-	
-<div class="zoo-profile_user-detail">
-<h5 class="zoo-user-name">Mücahit TAŞGIRAN</h5>
-<p class="cd-headline loading-bar">
-<span class="cd-words-wrapper">
-<b class="is-visible">Biomedical Engineer</b>
-<b>Medical Device Product Assessor</b>
-<b>Quality Management System Auditor</b>
-</span>
-</p>
-</div><!--end zoo-profile_user-detail-->
+  <!-- Sticky Minimal Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">Mücahit Taşgıran</a>
 
-<ul class="list-unstyled col-12 align-items-center justify-content-center px-0 pt-4 pb-4 personal-detail mx-auto"><li>
-<i class="uil uil-phone-volume"></i>+90 553 681 5804</li>
-<li class="mt-1">
-<i class="uil uil-envelope mt-2"></i>mucahit@tasgiran.com</li>
-<li class="mt-1">
-<i class="uil uil-home mt-2"></i>Etimesgut / ANKARA</li>
-</ul><!--end personal-detail-->
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience"><span data-i18n-en>Experience</span><span data-i18n-tr>Deneyim</span></a>
+        <a href="#certifications"><span data-i18n-en>Certifications</span><span data-i18n-tr>Sertifikalar</span></a>
+        <a href="#scope"><span data-i18n-en>NB Scope</span><span data-i18n-tr>NB Kapsamı</span></a>
+        <a href="#standards"><span data-i18n-en>Standards</span><span data-i18n-tr>Standartlar</span></a>
+        <a href="#education"><span data-i18n-en>Education</span><span data-i18n-tr>Eğitim</span></a>
+      </nav>
 
-<div class="profile-socials">
-<ul class="list-inline social-icon text-center mx-auto mb-4"></li>
-<li class="list-inline-item">
-<a href="https://www.linkedin.com/in/mucahittasgiran/" class="bg-primary"><i class="uil uil-linkedin"></i></a>
-</li>
-<li class="list-inline-item"><a href="https://x.com/mucahit_tsgrn" class="bg-secondary"><i class="uil uil-twitter"></i>
-</a>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="tr">TR</button>
+        </div>
 
-<li class="list-inline-item">
-<a href="https://www.instagram.com/mucahit_tsgrn" class="bg-danger"><i class="uil uil-instagram-alt"></i></a>
-<li class="list-inline-item"><a href="https://www.facebook.com/mucahit.tasgiran" class="bg-blue">
-<i class="uil uil-facebook"></i>
-</a>
-</li>
-</ul><!--end social-icon--></div>
-</div><!--end profile-box-left -->
+        <!-- EN CV Download -->
+        <a class="btn-primary" data-i18n-en href="./Mucahit_Tasgiran_CV_EN.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          CV <span class="btn-label-long">(PDF)</span>
+        </a>
 
-<div class="profile-box-right">
-<section class="section-md">
-<div class="container">
-<div class="row">
-<div class="col-12">
-<h4 class="header-title mb-3">Hakkımda</h4>
-</div><!--end col-->
-<div class="col-sm-12 col-md-5 col-print-6">
+        <!-- TR CV Download -->
+        <a class="btn-primary" data-i18n-tr href="./Mucahit_Tasgiran_CV_TR.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          CV İndir <span class="btn-label-long">(PDF)</span>
+        </a>
+      </div>
+    </div>
+  </header>
 
-<p>
-<br>İşini severek yapan ve detayları çok önemseyen biriyim. İnsan ilişkileri noktasında esnek olmanın bana verimlilik olarak geri döndüğünü sıklıkla tecrübe ettim.
-Yeni şeyler öğrenmeyi, yeteneklerimi geliştirmeyi çok önemsiyorum.<br>
+  <main class="page">
 
-<br>- Standartların incelenmesi, literatür araştırması, rakip analizi ve tasarım gereksinimlerini belirleme.
+    <!-- Clean Hero Profile Card -->
+    <section class="card hero" aria-label="Profile overview">
+      <div class="hero-top">
+        <img class="avatar" src="images/users/user-4.jpg" alt="Mücahit Taşgıran" width="112" height="118" />
+        <div class="hero-body">
+          <h1 class="hero-name">Mücahit Taşgıran</h1>
+          <p class="hero-role" data-i18n-en>Biomedical Engineer &middot; EU MDR Lead Auditor &amp; Product Reviewer (NB 2292)</p>
+          <p class="hero-role" data-i18n-tr>Biyomedikal Mühendisi &middot; AB MDR Baş Denetçisi &amp; Ürün İnceleyici (NB 2292)</p>
 
-<br>- Geliştirilen yazılımların doğrulama testlerinin belirlenip test prosedürlerini tanımlayarak, teknik dokümanları ve raporları hazırlama.
+          <div class="meta-links">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Samsun, Türkiye
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:mucahit@tasgiran.com">mucahit@tasgiran.com</a>
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+905536815804">+90 (553) 681 58 04</a>
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <a href="https://www.linkedin.com/in/mucahittasgiran/" target="_blank" rel="noopener">linkedin.com/in/mucahittasgiran</a>
+            </span>
+          </div>
 
-<br>- Teknik servis ve kullanım kılavuzlarını hazırlama.
+          <p class="hero-summary" data-i18n-en>
+            Biomedical Engineer with 3 years of full-time Notified Body experience (UDEM, NB 2292) working under EU MDR (2017/745), MDD (93/42/EEC), and ISO 13485:2016 as a Lead Auditor, Product Reviewer, and Electrical Test Expert. Combines regulatory conformity assessment expertise across active medical devices with manufacturer-side R&amp;D, V&amp;V, and CE-marking experience as Product Manager for Türkiye's first locally developed ICU mechanical ventilator.
+          </p>
+          <p class="hero-summary" data-i18n-tr>
+            AB Tıbbi Cihaz Tüzüğü (MDR 2017/745), MDD (93/42/EEC) ve ISO 13485:2016 kapsamında Onaylanmış Kuruluş (UDEM, NB 2292) bünyesinde 3 yıl tam zamanlı Baş Denetçi, Ürün İnceleyici ve Elektriksel Test Uzmanı olarak görev yapmış Biyomedikal Mühendisi. Aktif tıbbi cihazlardaki uygunluk değerlendirme tecrübesini; Türkiye'nin ilk yerli yoğun bakım mekanik ventilatörü ve yenidoğan cihazları projelerindeki üretici tarafı Ar-Ge, V&amp;V ve CE belgelendirme birikimiyle birleştirir.
+          </p>
+        </div>
+      </div>
+    </section>
 
-<br>- Yeni malzeme/tedarikçi araştırması yapma.
+    <!-- Professional Experience -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span data-i18n-en>Professional Experience</span>
+          <span data-i18n-tr>Mesleki Deneyim</span>
+        </h2>
+      </div>
 
-<br>- ERP sistemi ve kullanımı deneyimi.
+      <div class="card exp-card">
+        <div class="timeline">
 
-<br>- Üretim planlama.
+          <!-- UDEM -->
+          <article class="role-item">
+            <div class="role-header">
+              <h3 class="role-title">
+                <span data-i18n-en>EU MDR Lead Auditor, Product Reviewer &amp; Electrical Test Expert</span>
+                <span data-i18n-tr>AB MDR Baş Denetçisi, Ürün İnceleyici ve Elektriksel Test Uzmanı</span>
+              </h3>
+              <span class="role-dates"><span data-i18n-en>Oct 2023 &ndash; Oct 2026</span><span data-i18n-tr>Eki 2023 &ndash; Eki 2026</span></span>
+            </div>
+            <p class="role-org">
+              <span data-i18n-en>UDEM International Certification, Auditing and Training Centre (Notified Body &ndash; NB 2292)</span>
+              <span data-i18n-tr>UDEM Uluslararası Belgelendirme Denetim Eğitim Merkezi (Onaylanmış Kuruluş &ndash; NB 2292)</span>
+            </p>
+            <ul class="role-bullets" data-i18n-en>
+              <li>Served as a full-time internal Lead Auditor, Site Auditor, Product Reviewer, and Electrical Test Expert under EU MDR (2017/745), MDD (93/42/EEC), and ISO 13485:2016.</li>
+              <li>Led initial certification, surveillance, unannounced, follow-up, and critical supplier QMS audits at domestic and international manufacturers across active medical devices, sterilisers, AI/SaMD software, and Class IIb/III packaging/labelling processes.</li>
+              <li>Reviewed MDR Annex II/III technical documentation, PSURs, and PMCF reports, evaluating IEC 60601-1 / 60601-1-2 test reports, ISO 14971 risk files, IEC 62304 software, and IEC 62366-1 usability documentation.</li>
+            </ul>
+            <ul class="role-bullets" data-i18n-tr>
+              <li>AB MDR (2017/745), MDD (93/42/EEC) ve ISO 13485:2016 kapsamında tam zamanlı İç Uzman olarak Baş Denetçi, Saha Denetçisi, Ürün İnceleyici ve Elektriksel Test Uzmanı görevlerini yürüttü.</li>
+              <li>Yurt içi ve yurt dışı üreticilerde ilk belgelendirme, gözetim, habersiz, takip ve kritik tedarikçi KYS denetimlerini yönetti (aktif tıbbi cihazlar, sterilizatörler, AI/SaMD yazılımları ve Sınıf IIb/III ambalajlama/etiketleme süreçleri).</li>
+              <li>MDR Ek II/III teknik dosyalarını, PSUR ve PMCF raporlarını inceledi; IEC 60601-1 / 60601-1-2 test raporları, ISO 14971 risk yönetimi, IEC 62304 yazılım ve IEC 62366-1 kullanılabilirlik dosyalarını değerlendirdi.</li>
+            </ul>
+          </article>
 
-<br>- Test aşamalarını planlama ve uygulama.
+          <!-- Biosys -->
+          <article class="role-item">
+            <div class="role-header">
+              <h3 class="role-title">
+                <span data-i18n-en>Product Manager / Biomedical Engineer</span>
+                <span data-i18n-tr>Ürün Müdürü / Biyomedikal Mühendisi</span>
+              </h3>
+              <span class="role-dates"><span data-i18n-en>Aug 2020 &ndash; Dec 2022</span><span data-i18n-tr>Ağu 2020 &ndash; Ara 2022</span></span>
+            </div>
+            <p class="role-org">Biosys Biyomedikal Mühendislik A.Ş.</p>
+            <ul class="role-bullets" data-i18n-en>
+              <li>Managed R&amp;D, design V&amp;V, CE marking, and transition to series production for Türkiye's first locally developed ICU mechanical ventilator, alongside high-flow oxygen therapy units, ventilator-compatible humidifiers, and patient monitors.</li>
+              <li>Defined regulatory requirements per IEC 60601-1, IEC 60601-1-8, ISO 80601-2-12, ISO 14971, ISO 10993, ISO 18562, and ISO 13485; executed IQ/OQ/PQ test method and process validations.</li>
+              <li>Compiled CE Technical Documentation (STED, risk management, clinical evaluation inputs, IFU, DoC), developed software V&amp;V protocols, worked on HL7 and embedded interfaces (UART, SPI, USB, Modbus, CAN, I2C), and supported Canias ERP integration.</li>
+            </ul>
+            <ul class="role-bullets" data-i18n-tr>
+              <li>Türkiye'nin ilk yerli yoğun bakım mekanik ventilatörünün yanı sıra yüksek akış oksijen terapi cihazı, nemlendirici ve hasta monitörlerinin Ar-Ge, tasarım V&amp;V, CE belgelendirme ve seri üretim geçiş süreçlerini yönetti.</li>
+              <li>IEC 60601-1, IEC 60601-1-8, ISO 80601-2-12, ISO 14971, ISO 10993, ISO 18562 ve ISO 13485 gereksinimlerini belirledi; IQ/OQ/PQ test metodu ve proses validasyonlarını yürüttü.</li>
+              <li>CE Teknik Dosyası (STED, risk yönetimi, klinik değerlendirme girdileri, IFU, DoC) ve yazılım doğrulama protokollerini hazırladı; HL7 ve gömülü haberleşme arayüzleri (UART, SPI, USB, Modbus, CAN, I2C) ile Canias ERP entegrasyonunda görev aldı.</li>
+            </ul>
+          </article>
 
-<br>- Teknik destek ve servis.
-</p>
-                                        
-</div><!--end col-->
-<div class="col-sm-12 col-md-5 col-print-5 offset-lg-1">
-<h4 class="text-primary font-weight-bold">Kişisel</h4>
-                                            
-<p>
-<span class="personal-detail-title">Doğum Tarihi</span>
-<span class="personal-detail-info">09 Ağustos 1992</span>
-</p>
-                                            
-<p>
-<span class="personal-detail-title">Diller</span>
-<span class="personal-detail-info">İngilizce (B2)</span>
-</p>
+          <!-- Okuman -->
+          <article class="role-item">
+            <div class="role-header">
+              <h3 class="role-title">
+                <span data-i18n-en>Production Planning &amp; R&amp;D / Test Engineer</span>
+                <span data-i18n-tr>Üretim Planlama ve Ar-Ge / Test Mühendisi</span>
+              </h3>
+              <span class="role-dates"><span data-i18n-en>Nov 2018 &ndash; Aug 2020</span><span data-i18n-tr>Kas 2018 &ndash; Ağu 2020</span></span>
+            </div>
+            <p class="role-org">Okuman Medikal Sistemler A.Ş.</p>
+            <ul class="role-bullets" data-i18n-en>
+              <li>Handled design V&amp;V, IQ/OQ/PQ process validation, incoming/in-process QC, electronic board testing, and supplier sourcing for neonatal &amp; transport incubators, radiant warmers, LED phototherapy units, resuscitation devices, and patient monitors.</li>
+              <li>Prepared CE technical file documentation (STED, IFU, DoC), planned electrical safety and performance type tests, and performed hospital installations, commissioning, and acceptance testing domestically and abroad.</li>
+            </ul>
+            <ul class="role-bullets" data-i18n-tr>
+              <li>Yenidoğan ve transport küvöz, radyant ısıtıcı, LED fototerapi, resüsitasyon cihazları ve hasta monitörleri için tasarım V&amp;V, IQ/OQ/PQ proses validasyonu, giriş/proses kalite kontrol, elektronik kart testi ve tedarikçi araştırmasını yürüttü.</li>
+              <li>CE teknik dosya dokümantasyonunu (STED, IFU, DoC) hazırladı; elektriksel güvenlik/performans tip testlerini planladı ve yurt içi/yurt dışı hastane kurulum ve kabul testlerini gerçekleştirdi.</li>
+            </ul>
+          </article>
 
-<p>
-<span class="personal-detail-title">Ehliyet</span>
-<span class="personal-detail-info">B+A2</span>
-</p>
-                                            
-<p>
-<span class="personal-detail-title">Medeni Durum</span>
-<span class="personal-detail-info">Evli</span>
-</p>
-                                            
-<p>
-<span class="personal-detail-title">Askerlik</span>
-<span class="personal-detail-info">Yapıldı</span>
-</p>
-                                            
-<p>
-<span class="personal-detail-title">Uyruk</span>
-<span class="personal-detail-info">Türkiye Cumhuriyeti</span>
-</p>
-	
-</div><!--end col-->
-</div><!--end row-->
-</div><!--end container-->
-</section><!--end section-->
+          <!-- Ertunc Ozcan -->
+          <article class="role-item">
+            <div class="role-header">
+              <h3 class="role-title">
+                <span data-i18n-en>Sales &amp; Clinical Application Specialist</span>
+                <span data-i18n-tr>Satış ve Klinik Aplikasyon Uzmanı</span>
+              </h3>
+              <span class="role-dates">2017 &ndash; 2018</span>
+            </div>
+            <p class="role-org">Ertunç Özcan Medikal</p>
+            <ul class="role-bullets" data-i18n-en>
+              <li>Installed and commissioned ICU, anaesthesia, and patient monitoring systems in hospitals, delivered clinical training to physicians and nursing staff, and coordinated after-sales technical service.</li>
+            </ul>
+            <ul class="role-bullets" data-i18n-tr>
+              <li>Yoğun bakım, anestezi ve hasta izleme sistemlerinin hastane kurulum ve devreye alma süreçlerini yürüttü; hekim ve sağlık personeline klinik aplikasyon eğitimleri verip satış sonrası servisi koordine etti.</li>
+            </ul>
+          </article>
 
-<section class="section-md">
-<div class="container">
-<div class="row">
-<div class="col-12">
-	
-<h4 class="header-title mb-3">Eğitim & Deneyimler</h4>
-</div><!--end col-->
+          <!-- Early Internships -->
+          <article class="role-item role-compact">
+            <div class="role-header">
+              <h3 class="role-title">
+                <span data-i18n-en>Early Biomedical Technical Internships</span>
+                <span data-i18n-tr>Biyomedikal Teknik Servis ve Mühendislik Stajları</span>
+              </h3>
+              <span class="role-dates">2011 &ndash; 2014</span>
+            </div>
+            <p class="role-compact-text" data-i18n-en>
+              Özel Yediocak Dialysis Centre (2013&ndash;2014, haemodialysis system maintenance + 4 months voluntary work), Afyon Kocatepe University Hospital (2012&ndash;2013), and Hatay Dörtyol State Hospital (2011&ndash;2012).
+            </p>
+            <p class="role-compact-text" data-i18n-tr>
+              Özel Yediocak Diyaliz Merkezi (2013&ndash;2014, hemodiyaliz sistemleri bakımı + 4 ay gönüllü çalışma), Afyon Kocatepe Üniversitesi Hastanesi (2012&ndash;2013) ve Hatay Dörtyol Devlet Hastanesi (2011&ndash;2012).
+            </p>
+          </article>
 
-<div class="col-sm-12 col-md-7 col-print-7">
-<div class="row">
-	
-<div class="col-sm-12 col-md-6 col-print-6">
-<div class="resume-icon">
-<i class="uil uil-graduation-hat"></i>
-<h5 class="mt-n2">Eğitim</h5>
-</div><!--end resume-icon-->
+        </div>
+      </div>
+    </section>
 
-<div class="timeline">
+    <!-- Certifications & Accredited Training -->
+    <section id="certifications" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span data-i18n-en>Certifications &amp; Accredited Training</span>
+          <span data-i18n-tr>Sertifikalar ve Akredite Eğitimler</span>
+        </h2>
+      </div>
 
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">2013 - 2016</div>
-<h5 class="my-1 text-dark">Lisans</h5>
-<p>Yakın Doğu Üniversitesi Biyomedikal Mühendisliği</p>
-</div>
-</div><!--end time-item-->
-                                                        
-<div class="time-item mt-3">                   
-<div class="item-info">
-<div class="font-14">2010 - 2013</div>
-<h5 class="my-1 text-dark">Ön Lisans</h5>
-<p>Afyon Kocatepe Üniversitesi Biyomedikal Cihaz teknolojileri</p>
-</div>
-</div><!--end time-item-->
-	
-<div class="time-item  mt-3">
-<div class="item-info">
-<div class="font-14">2006 - 2010</div>
-<h5 class="my-1 text-dark">Lise</h5>
-<p>Anadolu Teknik Lisesi Endüstriyel Bakım Onarım</p>
-</div>
-</div><!--end time-item-->
-	
-</div><!--end timeline-->
-	
-</div><!--end col-->
-						    
-<div class="col-sm-12 col-md-6  col-print-6">
-<div class="resume-icon">
-<i class="uil uil-suitcase-alt"></i>
-<h5 class="mt-n2">Deneyim</h5>
-</div><!--end resume-icon-->
-	
-<div class="timeline">												
- <div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">10/2023</div>
-<h5 class="my-1 text-dark">Denetçi</h5>
-<p>UDEM A.Ş.</p>
-</div>
-</div><!--end time-item-->
-                                                    																	
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">12/2022 - 10/2023</div>
-<h5 class="my-1 text-dark">Satış</h5>
-<p>İncekaralar A.Ş.</p>
-</div>
-</div><!--end time-item-->
-								
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">8/2020 - 10/2022</div>
-<h5 class="my-1 text-dark">Product Manager/ BME</h5>
-<p>Biosys Biyomedikal Mühendislik A.Ş.</p>
-</div>
-</div><!--end time-item-->
-                                                    	
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">11/2018 - 8/2020</div>
-<h5 class="my-1 text-dark">Biyomedikal Mühendisi</h5>
-<p>Okuman Medikal Sis. A. Ş.</p>
-</div>
-</div><!--end time-item-->
-								
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">06/2017 - 11/2018</div>
-<h5 class="my-1 text-dark">Biyomedikal Mühendisi</h5>
-<p>Ertunç Özcan Sağlık Sis.</p>
-</div>	
-</div><!--end time-item-->
-	
-</div><!--end timeline-->
-	
-</div><!--end col-->
-						    
-<div class="col-sm-12 col-md-6  col-print-6">
-<div class="resume-icon">
-<i class="uil uil-suitcase-alt"></i>
-<h5 class="mt-n2">Deneyim</h5>
-</div><!--end resume-icon-->
-<div class="timeline">
-																
-<div class="time-item mt-3">
-<div class="item-info">
-<div class="font-14">10/2023</div>
-<h5 class="my-1 text-dark">Denetçi</h5>
-<p>UDEM A.Ş.</p>
-</div>
-</div><!--end time-item-->
-	
-</div><!--end timeline-->
-	
-</div><!--end col-->
-</div><!--end row-->
-</div>
-</div>
-</div><!--end container-->
-</section><!--end section-->
+      <div class="cert-grid">
+        <div class="card cert-card">
+          <h3 class="cert-category"><span data-i18n-en>QMS &amp; Notified Body Auditing</span><span data-i18n-tr>KYS ve Onaylanmış Kuruluş Denetçiliği</span></h3>
+          <ul class="cert-list">
+            <li><strong>ISO 13485:2016 <span data-i18n-en>Auditor / Lead Auditor</span><span data-i18n-tr>Denetçi / Baş Denetçi</span></strong> &mdash; <span data-i18n-en>5-Day, Exemplar Global</span><span data-i18n-tr>5 Günlük, Exemplar Global</span> (ANKA Global, 2023)</li>
+            <li><strong>EU MDR (2017/745)</strong> &mdash; <span data-i18n-en>5-Day Comprehensive Training</span><span data-i18n-tr>5 Günlük Kapsamlı Eğitim</span> (UDEM, 2023)</li>
+            <li><strong>EN ISO/IEC 17021-1:2015 &amp; IAF MD 5 / MD 9:2023</strong> (UDEM, 2023)</li>
+            <li><strong>ISO 19011:2018</strong> &mdash; <span data-i18n-en>Internal Auditor</span><span data-i18n-tr>İç Denetçi</span> (PCA, 2024)</li>
+          </ul>
+        </div>
 
-	
-                            <section class="section-md my-clients">
-                                <div class="container">
-                                    <div class="row justify-content-between">
-					<div class="col-md-2 col-12 col-sm-4">
-                                            <img src="images/brand/6.png" alt="" class="img-fluid ">
-                                        </div><!--end col-->
-                                        <div class="col-md-2 col-12 col-sm-4">
-                                            <img src="images/brand/1.png" alt="" class="img-fluid ">
-                                        </div><!--end col-->
-                                        <div class="col-md-2 col-6">
-                                            <img src="images/brand/2.png" alt="" class="img-fluid ">
-                                        </div><!--end col-->
-                                        <div class="col-md-2 col-6">
-                                            <img src="images/brand/3.png" alt="" class="img-fluid ">
-                                        </div><!--end col-->
-                                        <div class="col-md-2 col-6">
-                                            <img src="images/brand/4.png" alt="" class="img-fluid ">
-                                        </div><!--end col-->
-                                        <div class="col-md-2 col-6">
-                                            <img src="images/brand/5.png" alt="" class="img-fluid ">
-                                        </div> <!--end col-->
-                                    </div><!--end row-->
-                                </div><!--end container-->
-                            </section><!--end section-->
+        <div class="card cert-card">
+          <h3 class="cert-category"><span data-i18n-en>Electrical Safety &amp; EMC</span><span data-i18n-tr>Elektriksel Güvenlik ve EMC</span></h3>
+          <ul class="cert-list">
+            <li><strong>IEC 60601-1 &amp; IEC 60601-1-2 (EMC)</strong> (LVT Academy, 2024)</li>
+            <li><strong>IEC 60601-1-6, IEC 60601-1-8 &amp; IEC 60601-1-11</strong> (LVT Academy, 2024)</li>
+            <li><strong>EN 62353</strong> &mdash; <span data-i18n-en>Recurrent &amp; Post-Repair Testing</span><span data-i18n-tr>Tekrar ve Tamir Sonrası Deneyler</span> (UDEM, 2024)</li>
+          </ul>
+        </div>
 
-                            <section class="section-md thanks-text">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-12">
-                                            <h3 class="text-center">Teşekkürler !</h3>
-                                        </div> <!--end col-->
-                                    </div><!--end row-->
-                                </div><!--end container-->
-                            </section><!--end section-->
+        <div class="card cert-card">
+          <h3 class="cert-category"><span data-i18n-en>Post-Market, Usability &amp; UDI</span><span data-i18n-tr>Piyasaya Arz Sonrası, Kullanılabilirlik ve UDI</span></h3>
+          <ul class="cert-list">
+            <li><strong>EU MDR PMS, PSUR, PMCF &amp; SSCP</strong> (AdviQual, 2024)</li>
+            <li><strong>EN IEC 62366-1:2015</strong> &mdash; <span data-i18n-en>Usability Engineering</span><span data-i18n-tr>Kullanılabilirlik Mühendisliği</span> (AdviQual, 2023)</li>
+            <li><strong>EUDAMED &amp; UDI</strong> (AdviQual, 2023)</li>
+          </ul>
+        </div>
 
-                            <footer class="footer-area">
-                                <div class="container">
-                                    <div class="row">
-                                        <div class="col-sm-12 text-center">
-                                            <p class="copyright mb-0 py-4">© 2020</p>
-                                        </div><!--end col-->
-                                    </div><!--end row-->
-                                </div> <!--end container-->
-                            </footer> <!--end footer-area-->
-                        </div><!--end profile-box-right -->
-                    </div> <!-- end col -->
-                </div><!-- end row -->
-            </div><!-- container -->
-        </div><!--end main-wraper-->
+        <div class="card cert-card">
+          <h3 class="cert-category"><span data-i18n-en>Risk Management &amp; Biocompatibility</span><span data-i18n-tr>Risk Yönetimi ve Biyouyumluluk</span></h3>
+          <ul class="cert-list">
+            <li><strong>ISO 14971:2019</strong> &mdash; <span data-i18n-en>Risk Management for Medical Devices</span><span data-i18n-tr>Tıbbi Cihazlarda Risk Yönetimi</span> (UDEM, 2023)</li>
+            <li><strong>ISO 10993-1</strong> &mdash; <span data-i18n-en>Biological Evaluation</span><span data-i18n-tr>Biyolojik Değerlendirme</span> (UDEM, 2024)</li>
+            <li><strong>ISO 10993-18:2020</strong> &mdash; <span data-i18n-en>Chemical Characterisation (with Exam)</span><span data-i18n-tr>Kimyasal Karakterizasyon (Sınavlı)</span> (CanceRNA, 2025)</li>
+          </ul>
+        </div>
 
+        <div class="card cert-card span-2">
+          <h3 class="cert-category"><span data-i18n-en>Sterilisation, Cleanroom &amp; Packaging Validation</span><span data-i18n-tr>Sterilizasyon, Temizoda ve Paketleme Validasyonu</span></h3>
+          <ul class="cert-list">
+            <li><strong><span data-i18n-en>EO &amp; Radiation Sterilisation Validation</span><span data-i18n-tr>Etilen Oksit ve Radyasyon Sterilizasyon Validasyonu</span></strong> (Conswell, 2023) &middot; <strong><span data-i18n-en>Reprocessing &amp; Steam Sterilisation Validation</span><span data-i18n-tr>Reprocessing ve Buharlı Sterilizasyon Validasyonu</span></strong> (Conswell, 2025)</li>
+            <li><strong><span data-i18n-en>Cleanroom, Packaging &amp; Stability Validation</span><span data-i18n-tr>Temizoda, Paketleme ve Stabilite Validasyonu</span></strong> (Conswell, 2025) &middot; <strong><span data-i18n-en>Shelf-Life, Accelerated Ageing &amp; Transport Validation</span><span data-i18n-tr>Raf Ömrü, Hızlandırılmış Yaşlandırma ve Taşıma Validasyonu</span></strong> (Erin Quality, 2024)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        <!-- jQuery  -->
-        <script src="js/jquery.min.js"></script>
-        <script src="js/bootstrap.bundle.min.js"></script>
-        <script src="plugins/ripple/jquery.ripples.js"></script>
-        <script src="plugins/animated/headline.js"></script>
-        <script src="plugins/counter/jquery.counterup.min.js"></script>
-        <script src="plugins/counter/waypoints.min.js"></script>
-        <script src="plugins/filter/isotope.pkgd.min.js"></script>
-        <script src="plugins/filter/masonry.pkgd.min.js"></script>
-        <script src="plugins/filter/jquery.magnific-popup.min.js"></script>
+    <!-- Simplified NB 2292 Scope & Audit Summary -->
+    <section id="scope" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span data-i18n-en>Notified Body Scope &amp; Audit Summary (NB 2292)</span>
+          <span data-i18n-tr>Onaylanmış Kuruluş Kapsamı ve Denetim Özeti (NB 2292)</span>
+        </h2>
+        <p class="section-note">
+          <span data-i18n-en>EU MDR (2017/745) &amp; MDD (93/42/EEC) &middot; 2023&ndash;2026</span>
+          <span data-i18n-tr>AB MDR (2017/745) &amp; MDD (93/42/EEC) &middot; 2023&ndash;2026</span>
+        </p>
+      </div>
 
-        <!-- App js -->
-        <script src="js/app.js"></script>
-  
-    </body>
+      <div class="card nb-card">
+        <!-- Audit Counts -->
+        <div class="audit-stats">
+          <div class="audit-stat">
+            <div class="audit-stat-num">71</div>
+            <div class="audit-stat-label"><span data-i18n-en>On-Site Audits</span><span data-i18n-tr>Saha Denetimi</span></div>
+            <div class="audit-stat-detail">
+              <span data-i18n-en>62 MDR &amp; 9 MDD across Türkiye, China &amp; South Korea (52 QMS, 8 unannounced, 8 critical supplier, 3 follow-up).</span>
+              <span data-i18n-tr>Türkiye, Çin ve Güney Kore'de 62 MDR, 9 MDD (52 KYS, 8 habersiz, 8 kritik tedarikçi, 3 takip denetimi).</span>
+            </div>
+          </div>
+
+          <div class="audit-stat">
+            <div class="audit-stat-num">37</div>
+            <div class="audit-stat-label"><span data-i18n-en>Technical Assessments</span><span data-i18n-tr>Teknik Değerlendirme</span></div>
+            <div class="audit-stat-detail">
+              <span data-i18n-en>23 MDR Technical Documentation reviews, 5 PSURs, 1 PMCF review, and 8 MDD technical/change reviews.</span>
+              <span data-i18n-tr>23 MDR Teknik Dosya, 5 PSUR, 1 PMCF ve 8 MDD teknik dosya / değişiklik incelemesi.</span>
+            </div>
+          </div>
+
+          <div class="audit-stat">
+            <div class="audit-stat-num"><span data-i18n-en>3 Years</span><span data-i18n-tr>3 Yıl</span></div>
+            <div class="audit-stat-label"><span data-i18n-en>Full-Time Internal Specialist</span><span data-i18n-tr>Tam Zamanlı İç Uzman</span></div>
+            <div class="audit-stat-detail">
+              <span data-i18n-en>Authorised as Lead Auditor, Site Auditor (SA), Product Reviewer (PR), and Electrical Test Expert.</span>
+              <span data-i18n-tr>Baş Denetçi, Saha Denetçisi (SA), Ürün İnceleyici (PR) ve Elektriksel Test Uzmanı yetkileri.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simplified MDR Scope Codes -->
+        <div class="scope-groups">
+          <div>
+            <div class="scope-group-head">
+              <span class="role-pill role-pr"><span data-i18n-en>Product Reviewer (PR)</span><span data-i18n-tr>Ürün İnceleyici (PR)</span></span>
+            </div>
+            <ul class="scope-list">
+              <li>
+                <span class="code-pill">MDA 0203</span>
+                <span>
+                  <span data-i18n-en>Vital parameter monitors (cardiovascular, respiratory, multi-parameter, NIBP)</span>
+                  <span data-i18n-tr>Hayati parametre monitörleri (kardiyovasküler, solunum, çok parametreli, NIBP)</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill">MDA 0303</span>
+                <span>
+                  <span data-i18n-en>Hyperthermia / hypothermia devices (incubators, patient &amp; fluid warmers)</span>
+                  <span data-i18n-tr>Hipertermi / hipotermi cihazları (küvözler, hasta ve kan/sıvı ısıtıcıları)</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill">MDA 0307</span>
+                <span>
+                  <span data-i18n-en>Active respiratory devices (ICU &amp; transport ventilators; excl. hyperbaric)</span>
+                  <span data-i18n-tr>Aktif solunum cihazları (yoğun bakım ve transport ventilatörleri; hiperbarik hariç)</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill">MDS 1010</span>
+                <span>
+                  <span data-i18n-en>Active devices incorporating a measuring function</span>
+                  <span data-i18n-tr>Ölçme fonksiyonuna sahip aktif tıbbi cihazlar</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill"><span data-i18n-en>Electrical</span><span data-i18n-tr>Elektriksel</span></span>
+                <span>
+                  <span data-i18n-en>IEC 60601-1 electrical safety &amp; IEC 60601-1-2 EMC verification</span>
+                  <span data-i18n-tr>IEC 60601-1 elektriksel güvenlik ve IEC 60601-1-2 EMC doğrulaması</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="scope-group-head">
+              <span class="role-pill role-sa"><span data-i18n-en>Lead / Site Auditor (SA)</span><span data-i18n-tr>Baş / Saha Denetçisi (SA)</span></span>
+            </div>
+            <ul class="scope-list">
+              <li>
+                <span class="code-pill">MDT 2010</span>
+                <span>
+                  <span data-i18n-en>Devices using electronic components including communication modules</span>
+                  <span data-i18n-tr>İletişim modülleri dâhil elektronik bileşenlerle imal edilen cihazlar</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill">MDT 2011</span>
+                <span>
+                  <span data-i18n-en>Packaging, labelling, IFU, and UDI processes (MDR Annex I, Sec. 23)</span>
+                  <span data-i18n-tr>Ambalajlama, etiketleme, IFU ve UDI süreçleri (MDR Ek I, Böl. 23)</span>
+                </span>
+              </li>
+              <li>
+                <span class="code-pill">MDT 2012</span>
+                <span>
+                  <span data-i18n-en>Installation, commissioning, and service audits (excl. refurbishment)</span>
+                  <span data-i18n-tr>Hastane kurulum, devreye alma ve servis denetimleri (yenileştirme hariç)</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Standards & Tools -->
+    <section id="standards" class="section">
+      <div class="section-head">
+        <h2 class="section-title">
+          <span data-i18n-en>Technical Standards &amp; Tools</span>
+          <span data-i18n-tr>Teknik Standartlar ve Araçlar</span>
+        </h2>
+      </div>
+
+      <div class="card skills-card">
+        <div>
+          <h3 class="skill-group-title"><span data-i18n-en>Regulatory &amp; QMS</span><span data-i18n-tr>Mevzuat ve KYS</span></h3>
+          <div class="tag-row">
+            <span class="tag">EU MDR (2017/745)</span>
+            <span class="tag">MDD (93/42/EEC)</span>
+            <span class="tag">ISO 13485:2016</span>
+            <span class="tag">ISO 19011</span>
+            <span class="tag">ISO/IEC 17021-1</span>
+            <span class="tag">IAF MD 5 / MD 9</span>
+            <span class="tag">Annex II / III / IX / XI</span>
+            <span class="tag">MEDDEV 2.7/1 Rev. 4 (CER)</span>
+            <span class="tag">PMS / PSUR / PMCF / SSCP</span>
+            <span class="tag">EUDAMED &amp; UDI</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="skill-group-title"><span data-i18n-en>Device Safety, Risk &amp; Software</span><span data-i18n-tr>Cihaz Güvenliği, Risk ve Yazılım</span></h3>
+          <div class="tag-row">
+            <span class="tag">IEC 60601-1</span>
+            <span class="tag">IEC 60601-1-2 (EMC)</span>
+            <span class="tag">IEC 60601-1-6 / -1-8 / -1-11</span>
+            <span class="tag">ISO 80601-2-12</span>
+            <span class="tag">IEC 60601-2-19</span>
+            <span class="tag">EN 62353</span>
+            <span class="tag">ISO 14971:2019</span>
+            <span class="tag">IEC 62304</span>
+            <span class="tag">IEC 62366-1</span>
+            <span class="tag">SaMD</span>
+            <span class="tag">ISO 10993 Series</span>
+            <span class="tag">ISO 18562</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="skill-group-title"><span data-i18n-en>Engineering, Validation &amp; Protocols</span><span data-i18n-tr>Mühendislik, Validasyon ve Protokoller</span></h3>
+          <div class="tag-row">
+            <span class="tag">Design V&amp;V</span>
+            <span class="tag">IQ / OQ / PQ Validation</span>
+            <span class="tag">HL7</span>
+            <span class="tag">UART / SPI / USB / Modbus / CAN / I2C</span>
+            <span class="tag">Canias ERP</span>
+            <span class="tag">MS Project</span>
+            <span class="tag">Autodesk 3ds Max</span>
+            <span class="tag">Adobe Illustrator / InDesign</span>
+            <span class="tag">Nextion &amp; Arduino</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Languages -->
+    <section id="education" class="section">
+      <div class="split-grid">
+        <div class="card edu-card">
+          <h2 class="sub-heading"><span data-i18n-en>Education</span><span data-i18n-tr>Eğitim</span></h2>
+
+          <div class="edu-item">
+            <div>
+              <div class="edu-degree"><span data-i18n-en>BSc in Biomedical Engineering</span><span data-i18n-tr>Lisans &ndash; Biyomedikal Mühendisliği</span></div>
+              <div class="edu-school"><span data-i18n-en>Near East University</span><span data-i18n-tr>Yakın Doğu Üniversitesi</span></div>
+            </div>
+            <span class="edu-year">2013 &ndash; 2016</span>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <div class="edu-degree"><span data-i18n-en>Associate Degree in Biomedical Device Technology</span><span data-i18n-tr>Ön Lisans &ndash; Biyomedikal Cihaz Teknolojileri</span></div>
+              <div class="edu-school"><span data-i18n-en>Afyon Kocatepe University</span><span data-i18n-tr>Afyon Kocatepe Üniversitesi</span></div>
+            </div>
+            <span class="edu-year">2010 &ndash; 2013</span>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <div class="edu-degree"><span data-i18n-en>Technical High School, Electrical &amp; Electronics</span><span data-i18n-tr>Lise &ndash; Elektrik-Elektronik Bölümü</span></div>
+              <div class="edu-school"><span data-i18n-en>Hatay Dörtyol Anatolian Technical High School</span><span data-i18n-tr>Hatay Dörtyol Anadolu Teknik Lisesi</span></div>
+            </div>
+            <span class="edu-year">2006 &ndash; 2010</span>
+          </div>
+        </div>
+
+        <div class="card lang-card">
+          <h2 class="sub-heading"><span data-i18n-en>Languages &amp; Verification</span><span data-i18n-tr>Diller ve Doğrulama</span></h2>
+
+          <div class="lang-row">
+            <span class="lang-name"><span data-i18n-en>Turkish</span><span data-i18n-tr>Türkçe</span></span>
+            <span class="lang-level"><span data-i18n-en>Native</span><span data-i18n-tr>Ana Dil</span></span>
+          </div>
+
+          <div class="lang-row">
+            <span class="lang-name"><span data-i18n-en>English</span><span data-i18n-tr>İngilizce</span></span>
+            <span class="lang-level">
+              <span data-i18n-en>B2 Speaking &amp; Understanding &middot; B2&ndash;C1 Writing (NB-verified)</span>
+              <span data-i18n-tr>Anlama &amp; Konuşma: B2 &middot; Yazma: B2&ndash;C1 (NB onaylı)</span>
+            </span>
+          </div>
+
+          <p class="doc-note" data-i18n-en>
+            Official NB 2292 competency matrices, MDR/MDD audit logs, accredited training certificates, and employer reference letters are available upon request.
+          </p>
+          <p class="doc-note" data-i18n-tr>
+            Resmî NB 2292 yetkinlik matrisi, MDR/MDD denetim listeleri, akredite eğitim sertifikaları ve işveren referans yazıları talep hâlinde sunulabilir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>&copy; 2026 Mücahit Taşgıran &middot; Samsun, Türkiye</span>
+    <div class="footer-links">
+      <a href="mailto:mucahit@tasgiran.com">mucahit@tasgiran.com</a>
+      <a href="https://www.linkedin.com/in/mucahittasgiran/" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-i18n-en href="./Mucahit_Tasgiran_CV_EN.pdf" target="_blank" rel="noopener">Download CV (EN)</a>
+      <a data-i18n-tr href="./Mucahit_Tasgiran_CV_TR.pdf" target="_blank" rel="noopener">CV İndir (TR)</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btns = document.querySelectorAll("[data-set-lang]");
+
+      function applyLang(lang, persist) {
+        html.setAttribute("data-lang", lang);
+        html.setAttribute("lang", lang);
+        btns.forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-set-lang") === lang);
+        });
+        document.title = lang === "tr"
+          ? "Mücahit Taşgıran — Biyomedikal Mühendisi | AB MDR Baş Denetçisi & Ürün İnceleyici"
+          : "Mücahit Taşgıran — Biomedical Engineer | EU MDR Lead Auditor & Product Reviewer";
+        if (persist) {
+          try { localStorage.setItem("mt_lang", lang); } catch (e) {}
+          try {
+            var url = new URL(window.location.href);
+            url.searchParams.set("lang", lang);
+            window.history.replaceState({}, "", url.toString());
+          } catch (e) {}
+        }
+      }
+
+      applyLang(html.getAttribute("data-lang") || "en", false);
+      btns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-set-lang"), true);
+        });
+      });
+    })();
+  </script>
+</body>
 </html>
